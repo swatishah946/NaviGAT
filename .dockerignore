@@ -1,0 +1,5 @@
+IMU_DATA
+__pycache__
+*.npz.tmp
+.git
+notebooks

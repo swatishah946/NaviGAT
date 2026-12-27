@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+imuwifine/
+standin/
+cache_*.npz
+.pytest_cache/
+.venv/

@@ -1,0 +1,15 @@
+# training (already present on Colab apart from onnx / onnxruntime)
+numpy
+pandas
+scikit-learn
+lightgbm
+torch
+matplotlib
+huggingface_hub
+onnx
+onnxruntime
+# service and tests
+fastapi
+uvicorn
+httpx
+pytest
