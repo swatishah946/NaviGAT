@@ -2,6 +2,9 @@
 
 GPS is weak inside buildings, so phones use Wi-Fi to work out where they are. NaviGAT combines Wi-Fi with the phone's motion and magnetic sensors, and is trained to cope when one of them fails.
 
+Live dashboard: https://navigat.onrender.com
+
+
 ![Demo: a walk replayed with Wi-Fi switched off](docs/demo.png)
 
 ## Results
